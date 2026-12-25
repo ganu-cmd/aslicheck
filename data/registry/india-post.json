@@ -1,0 +1,34 @@
+{
+  "id": "india-post",
+  "name": "India Post",
+  "aliases": [
+    "IndiaPost",
+    "Department of Posts"
+  ],
+  "category": "courier",
+  "country": "IN",
+  "domains": [
+    "indiapost.gov.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "+9118002666868",
+      "label": "Customer care toll-free"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/help&Support/contactus",
+      "note": "Official India Post contact page listing Customer Care Toll Free Number 1800 266 6868"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source. No official WhatsApp support number was verified, so none is listed."
+}
