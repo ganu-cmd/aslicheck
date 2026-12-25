@@ -1,0 +1,16 @@
+Registry data licence: CC BY 4.0
+================================
+
+The registry data in data/registry/ (and the generated web/registry.json)
+is licensed under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You may copy, redistribute, remix and build upon the data, including
+commercially, as long as you give appropriate credit to AsliCheck and its
+contributors, link to the licence, and indicate if changes were made.
+
+The code (src/, bin/, scripts/, web/ app code, tests/) is licensed under
+the MIT License — see LICENSE.
+
+Organisation names and trademarks belong to their owners. Listing an
+organisation here does not imply endorsement by that organisation.
