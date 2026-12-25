@@ -1,0 +1,38 @@
+{
+  "id": "cybercrime-portal",
+  "name": "National Cyber Crime Reporting Portal (I4C)",
+  "aliases": [
+    "Cybercrime",
+    "I4C"
+  ],
+  "category": "government",
+  "country": "IN",
+  "domains": [
+    "cybercrime.gov.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "1930",
+      "label": "National cyber-fraud helpline (short code)"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.cybercrime.gov.in/cyber_suspect",
+      "note": "Official Cybercrime Portal page: report immediately at https://www.cybercrime.gov.in/ or 1930 National Helpline Number"
+    },
+    {
+      "url": "https://sancharsaathi.gov.in/",
+      "note": "Official Sanchar Saathi portal directing money-lost victims to 1930 / cybercrime.gov.in"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "Call 1930 as soon as possible after a financial fraud, then report on the portal. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+}
