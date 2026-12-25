@@ -1,0 +1,28 @@
+{
+  "id": "flipkart",
+  "name": "Flipkart",
+  "aliases": [
+    "Flipkart"
+  ],
+  "category": "ecommerce",
+  "country": "IN",
+  "domains": [
+    "flipkart.com"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://stories.flipkart.com/get-help-contact-flipkart-support",
+      "note": "Official Flipkart page: support via app/website Help Centre and chat; help centre at flipkart.com/helpcentre"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "No customer-care phone number verified from a fetched official Flipkart page, so none is listed. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+}
