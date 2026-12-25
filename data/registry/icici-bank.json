@@ -1,0 +1,66 @@
+{
+  "id": "icici-bank",
+  "name": "ICICI Bank",
+  "aliases": [
+    "ICICI",
+    "ICICIBank"
+  ],
+  "category": "bank",
+  "country": "IN",
+  "domains": [
+    "icici.bank.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "+9118001080",
+      "label": "Customer care (toll-free)"
+    },
+    {
+      "number": "+912233667777",
+      "label": "Domestic customers travelling overseas"
+    },
+    {
+      "number": "+9118002662",
+      "label": "Fraud-reporting helpline"
+    },
+    {
+      "number": "+911600313900",
+      "label": "Outbound transaction-confirmation call (do not treat a call from any other number as ICICI)"
+    },
+    {
+      "number": "+911600300900",
+      "label": "Outbound transaction-confirmation call"
+    },
+    {
+      "number": "+911600317900",
+      "label": "Outbound transaction-confirmation call"
+    },
+    {
+      "number": "+911600300800",
+      "label": "Outbound transaction-confirmation call"
+    },
+    {
+      "number": "+911600315800",
+      "label": "Outbound transaction-confirmation call"
+    },
+    {
+      "number": "+911600313800",
+      "label": "Outbound transaction-confirmation call"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.icici.bank.in/customer-care",
+      "note": "Official ICICI Bank customer-care page listing customer care, fraud helpline, outbound 1600-series numbers, cybercrime.gov.in / 1930 and sancharsaathi.gov.in guidance"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+}
