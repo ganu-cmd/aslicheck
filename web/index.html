@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AsliCheck — Is this number / link / UPI ID really official?</title>
+<meta name="description" content="Free open registry of real official contacts in India. Paste a number, link, UPI ID or SMS sender ID to check: official, unverified, or lookalike.">
+<style>
+  :root{--bg:#fff8ec;--card:#ffffff;--ink:#1a1a1a;--muted:#555;--green:#0b6e2f;--green-bg:#e3f5e8;--red:#a31212;--red-bg:#fde8e8;--amber:#8a5a00;--amber-bg:#fff3d6;--accent:#0b5394;--border:#ddd2bd}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.55}
+  body.large{font-size:23px}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+  h1{font-size:2rem;margin:.2em 0}
+  .tag{color:var(--muted);margin-top:0}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin:16px 0}
+  label{font-weight:700;display:block;margin-bottom:8px}
+  input[type=text]{width:100%;font-size:1.15em;padding:14px;border:2px solid var(--accent);border-radius:10px}
+  button{font-size:1.05em;font-weight:700;padding:13px 22px;border:0;border-radius:10px;background:var(--accent);color:#fff;cursor:pointer;margin-top:12px}
+  button.secondary{background:#eee;color:var(--ink);border:1px solid var(--border);padding:8px 14px;font-size:.95em}
+  button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap}
+  .verdict{border-radius:14px;padding:18px;margin:16px 0;border:2px solid}
+  .verdict h2{margin:.1em 0;font-size:1.6em}
+  .official{background:var(--green-bg);border-color:var(--green)} .official h2{color:var(--green)}
+  .lookalike{background:var(--red-bg);border-color:var(--red)} .lookalike h2{color:var(--red)}
+  .unverified{background:var(--amber-bg);border-color:var(--amber)} .unverified h2{color:var(--amber)}
+  .org{border-top:1px solid var(--border);padding:12px 0}
+  .org h3{margin:.2em 0}
+  .muted{color:var(--muted);font-size:.92em}
+  .helpline{background:#1a1a1a;color:#fff;border-radius:14px;padding:18px}
+  .helpline a{color:#ffd54d}
+  code{background:#f1ead9;padding:1px 6px;border-radius:6px;word-break:break-all}
+</style>
+</head>
+<body>
+<main>
+  <div class="toolbar" role="group" aria-label="Display options">
+    <button class="secondary" id="langBtn" type="button">हिंदी में देखें</button>
+    <button class="secondary" id="largeBtn" type="button" aria-pressed="false">A+ Large text</button>
+  </div>
+
+  <h1>✅ AsliCheck</h1>
+  <p class="tag" data-i18n="tag">Is this number, link or UPI ID really official? Paste it and check before you trust it.</p>
+
+  <section class="card" aria-labelledby="checkLabel">
+    <label id="checkLabel" for="input" data-i18n="label">Paste a phone number, website link, UPI ID or SMS sender ID</label>
+    <input type="text" id="input" autocomplete="off" autocapitalize="off" spellcheck="false"
+           placeholder="18001234  ·  hdfc-kyc-verify.example.com  ·  name@okbank  ·  AD-HDFCBK-S">
+    <button id="checkBtn" type="button" data-i18n="check">Check now</button>
+    <p class="muted" data-i18n="privacy">Your input never leaves this page. Checking happens on your phone/computer only.</p>
+  </section>
+
+  <div id="result" aria-live="polite"></div>
+
+  <section class="helpline">
+    <h2 data-i18n="lostTitle">Money already lost?</h2>
+    <p data-i18n="lostBody">Call the national cyber-fraud helpline 1930 immediately, then report at cybercrime.gov.in. Report suspected fraud calls/SMS/WhatsApp on Sanchar Saathi (sancharsaathi.gov.in → Chakshu). Never share OTP, UPI PIN, CVV or password with anyone.</p>
+  </section>
+
+  <section class="card">
+    <h2 data-i18n="registryTitle">Verified official contacts in the registry</h2>
+    <label for="search" data-i18n="searchLabel">Search organisations</label>
+    <input type="text" id="search" autocomplete="off" placeholder="SBI, HDFC, IRCTC, PhonePe…">
+    <div id="registry"></div>
+    <p class="muted" data-i18n="disclaimer">AsliCheck is an independent open-source project, not a government or bank service. The registry is small and growing: “not in registry” means unverified, never “safe”. Always confirm through the official app, official website or branch.</p>
+  </section>
+</main>
+<script src="registry-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
