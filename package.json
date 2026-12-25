@@ -1,0 +1,42 @@
+{
+  "name": "aslicheck",
+  "version": "0.1.0",
+  "description": "Open registry of real official contacts (India first) to fight impersonation fraud. Check a number, link, UPI ID or SMS sender ID: official, unverified, or lookalike.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "aslicheck": "bin/aslicheck.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "data",
+    "web",
+    "README.md",
+    "LICENSE",
+    "DATA-LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "validate": "node scripts/validate.js",
+    "build:web": "node scripts/build-web.js",
+    "check": "node bin/aslicheck.js check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "fraud-prevention",
+    "phishing",
+    "upi",
+    "impersonation",
+    "registry",
+    "open-data",
+    "cyber-safety"
+  ]
+}
