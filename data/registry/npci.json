@@ -1,0 +1,29 @@
+{
+  "id": "npci",
+  "name": "National Payments Corporation of India",
+  "aliases": [
+    "NPCI",
+    "UPI"
+  ],
+  "category": "payments",
+  "country": "IN",
+  "domains": [
+    "npci.org.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.npci.org.in/uploads/NPCI_Press_Release_RBI_Governor_Unveils_New_UPI_Capabilities_at_GFF_2026_AI_Powered_Customer_Support_and_Seamless_Tap_and_Pay_Experience_bb763a7670.pdf",
+      "note": "Official NPCI press release stating: For more information visit https://www.npci.org.in/"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "Domain only. NPCI operates UPI and other retail payment systems. Phone numbers, UPI handles, SMS sender IDs, app package IDs and social handles omitted: not verified from an official source."
+}
