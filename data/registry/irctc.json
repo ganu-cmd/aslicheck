@@ -1,0 +1,41 @@
+{
+  "id": "irctc",
+  "name": "Indian Railway Catering and Tourism Corporation",
+  "aliases": [
+    "IRCTC"
+  ],
+  "category": "travel",
+  "country": "IN",
+  "domains": [
+    "irctc.co.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "14646",
+      "label": "Customer support within India (short code)"
+    },
+    {
+      "number": "+918044647999",
+      "label": "Customer support outside India"
+    },
+    {
+      "number": "+918035734999",
+      "label": "Customer support outside India"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://contents.irctc.co.in/en/ContactUsEn.html",
+      "note": "Official IRCTC contact page listing 14646 within India and +91 numbers outside India"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+}
