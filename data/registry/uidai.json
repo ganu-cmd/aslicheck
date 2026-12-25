@@ -1,0 +1,38 @@
+{
+  "id": "uidai",
+  "name": "Unique Identification Authority of India (UIDAI)",
+  "aliases": [
+    "UIDAI",
+    "Aadhaar"
+  ],
+  "category": "government",
+  "country": "IN",
+  "domains": [
+    "uidai.gov.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "1947",
+      "label": "Aadhaar toll-free helpline (short code)"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://uidai.gov.in/images/CircularRegaringDosandDonts_21Sept2022.pdf",
+      "note": "Official UIDAI circular: contact UIDAI on toll-free helpline 1947"
+    },
+    {
+      "url": "https://uidai.gov.in/images/Press_Release_23_3_23.pdf",
+      "note": "Official UIDAI press release: toll free number 1947, email help@uidai.gov.in"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+}
