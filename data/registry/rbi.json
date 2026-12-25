@@ -1,0 +1,28 @@
+{
+  "id": "rbi",
+  "name": "Reserve Bank of India",
+  "aliases": [
+    "RBI"
+  ],
+  "category": "government",
+  "country": "IN",
+  "domains": [
+    "rbi.org.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26496",
+      "note": "Official RBI page stating the official website is https://www.rbi.org.in"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "Domain only. Phone numbers, SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source. RBI does not ask the public for OTP/PIN/CVV or KYC payment."
+}
