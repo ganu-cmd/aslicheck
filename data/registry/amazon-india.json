@@ -1,0 +1,29 @@
+{
+  "id": "amazon-india",
+  "name": "Amazon India",
+  "aliases": [
+    "Amazon"
+  ],
+  "category": "ecommerce",
+  "country": "IN",
+  "domains": [
+    "amazon.in",
+    "aboutamazon.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.aboutamazon.in/news/operations/contact-amazon-india-customer-service",
+      "note": "Official About Amazon India page: support via Amazon.in Customer Service page, chat, or request-a-call after sign-in"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "No public customer-care phone number verified from an official source, so none is listed: Amazon India support is via the Customer Service page / chat / requested callback. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+}
