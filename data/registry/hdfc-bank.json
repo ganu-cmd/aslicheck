@@ -1,0 +1,39 @@
+{
+  "id": "hdfc-bank",
+  "name": "HDFC Bank",
+  "aliases": [
+    "HDFC",
+    "HDFCBank"
+  ],
+  "category": "bank",
+  "country": "IN",
+  "domains": [
+    "hdfc.bank.in",
+    "hdfcbank.com"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "+9118001600",
+      "label": "Customer care"
+    },
+    {
+      "number": "+9118002600",
+      "label": "Customer care"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.hdfc.bank.in/contact-us",
+      "note": "Official HDFC Bank contact page listing 1800 1600 / 1800 2600 and directing fraud victims to 1930 / National Cyber Crime Portal"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "hdfcbank.com confirmed via official email addresses on the HDFC Bank contact page. SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+}
