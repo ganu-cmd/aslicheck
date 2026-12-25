@@ -1,0 +1,564 @@
+{
+  "generatedFrom": "data/registry",
+  "organisations": [
+    {
+      "id": "airtel",
+      "name": "Bharti Airtel",
+      "aliases": [
+        "Airtel"
+      ],
+      "category": "telecom",
+      "country": "IN",
+      "domains": [
+        "airtel.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "121",
+          "label": "Enquiries/requests from an Airtel number (short code)"
+        },
+        {
+          "number": "198",
+          "label": "Complaints, toll-free (short code)"
+        },
+        {
+          "number": "+919810012345",
+          "label": "From a non-Airtel number"
+        },
+        {
+          "number": "400",
+          "label": "Airtel Payments Bank, from an Airtel number (short code)"
+        },
+        {
+          "number": "+918800688006",
+          "label": "Airtel Payments Bank, from other numbers"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.airtel.in/blog/airtel-app/ways-to-talk-with-airtel-customer-care-support/",
+          "note": "Official Airtel support page listing 121, 198, 9810012345, and Airtel Payments Bank 400 / 8800688006"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+    },
+    {
+      "id": "amazon-india",
+      "name": "Amazon India",
+      "aliases": [
+        "Amazon"
+      ],
+      "category": "ecommerce",
+      "country": "IN",
+      "domains": [
+        "amazon.in",
+        "aboutamazon.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.in/news/operations/contact-amazon-india-customer-service",
+          "note": "Official About Amazon India page: support via Amazon.in Customer Service page, chat, or request-a-call after sign-in"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "No public customer-care phone number verified from an official source, so none is listed: Amazon India support is via the Customer Service page / chat / requested callback. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+    },
+    {
+      "id": "cybercrime-portal",
+      "name": "National Cyber Crime Reporting Portal (I4C)",
+      "aliases": [
+        "Cybercrime",
+        "I4C"
+      ],
+      "category": "government",
+      "country": "IN",
+      "domains": [
+        "cybercrime.gov.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "1930",
+          "label": "National cyber-fraud helpline (short code)"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.cybercrime.gov.in/cyber_suspect",
+          "note": "Official Cybercrime Portal page: report immediately at https://www.cybercrime.gov.in/ or 1930 National Helpline Number"
+        },
+        {
+          "url": "https://sancharsaathi.gov.in/",
+          "note": "Official Sanchar Saathi portal directing money-lost victims to 1930 / cybercrime.gov.in"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "Call 1930 as soon as possible after a financial fraud, then report on the portal. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+    },
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "aliases": [
+        "Flipkart"
+      ],
+      "category": "ecommerce",
+      "country": "IN",
+      "domains": [
+        "flipkart.com"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://stories.flipkart.com/get-help-contact-flipkart-support",
+          "note": "Official Flipkart page: support via app/website Help Centre and chat; help centre at flipkart.com/helpcentre"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "No customer-care phone number verified from a fetched official Flipkart page, so none is listed. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+    },
+    {
+      "id": "hdfc-bank",
+      "name": "HDFC Bank",
+      "aliases": [
+        "HDFC",
+        "HDFCBank"
+      ],
+      "category": "bank",
+      "country": "IN",
+      "domains": [
+        "hdfc.bank.in",
+        "hdfcbank.com"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "+9118001600",
+          "label": "Customer care"
+        },
+        {
+          "number": "+9118002600",
+          "label": "Customer care"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.hdfc.bank.in/contact-us",
+          "note": "Official HDFC Bank contact page listing 1800 1600 / 1800 2600 and directing fraud victims to 1930 / National Cyber Crime Portal"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "hdfcbank.com confirmed via official email addresses on the HDFC Bank contact page. SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+    },
+    {
+      "id": "icici-bank",
+      "name": "ICICI Bank",
+      "aliases": [
+        "ICICI",
+        "ICICIBank"
+      ],
+      "category": "bank",
+      "country": "IN",
+      "domains": [
+        "icici.bank.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "+9118001080",
+          "label": "Customer care (toll-free)"
+        },
+        {
+          "number": "+912233667777",
+          "label": "Domestic customers travelling overseas"
+        },
+        {
+          "number": "+9118002662",
+          "label": "Fraud-reporting helpline"
+        },
+        {
+          "number": "+911600313900",
+          "label": "Outbound transaction-confirmation call (do not treat a call from any other number as ICICI)"
+        },
+        {
+          "number": "+911600300900",
+          "label": "Outbound transaction-confirmation call"
+        },
+        {
+          "number": "+911600317900",
+          "label": "Outbound transaction-confirmation call"
+        },
+        {
+          "number": "+911600300800",
+          "label": "Outbound transaction-confirmation call"
+        },
+        {
+          "number": "+911600315800",
+          "label": "Outbound transaction-confirmation call"
+        },
+        {
+          "number": "+911600313800",
+          "label": "Outbound transaction-confirmation call"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.icici.bank.in/customer-care",
+          "note": "Official ICICI Bank customer-care page listing customer care, fraud helpline, outbound 1600-series numbers, cybercrime.gov.in / 1930 and sancharsaathi.gov.in guidance"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+    },
+    {
+      "id": "india-post",
+      "name": "India Post",
+      "aliases": [
+        "IndiaPost",
+        "Department of Posts"
+      ],
+      "category": "courier",
+      "country": "IN",
+      "domains": [
+        "indiapost.gov.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "+9118002666868",
+          "label": "Customer care toll-free"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.indiapost.gov.in/help&Support/contactus",
+          "note": "Official India Post contact page listing Customer Care Toll Free Number 1800 266 6868"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source. No official WhatsApp support number was verified, so none is listed."
+    },
+    {
+      "id": "irctc",
+      "name": "Indian Railway Catering and Tourism Corporation",
+      "aliases": [
+        "IRCTC"
+      ],
+      "category": "travel",
+      "country": "IN",
+      "domains": [
+        "irctc.co.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "14646",
+          "label": "Customer support within India (short code)"
+        },
+        {
+          "number": "+918044647999",
+          "label": "Customer support outside India"
+        },
+        {
+          "number": "+918035734999",
+          "label": "Customer support outside India"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://contents.irctc.co.in/en/ContactUsEn.html",
+          "note": "Official IRCTC contact page listing 14646 within India and +91 numbers outside India"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+    },
+    {
+      "id": "npci",
+      "name": "National Payments Corporation of India",
+      "aliases": [
+        "NPCI",
+        "UPI"
+      ],
+      "category": "payments",
+      "country": "IN",
+      "domains": [
+        "npci.org.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.npci.org.in/uploads/NPCI_Press_Release_RBI_Governor_Unveils_New_UPI_Capabilities_at_GFF_2026_AI_Powered_Customer_Support_and_Seamless_Tap_and_Pay_Experience_bb763a7670.pdf",
+          "note": "Official NPCI press release stating: For more information visit https://www.npci.org.in/"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "Domain only. NPCI operates UPI and other retail payment systems. Phone numbers, UPI handles, SMS sender IDs, app package IDs and social handles omitted: not verified from an official source."
+    },
+    {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "aliases": [
+        "PhonePe"
+      ],
+      "category": "payments",
+      "country": "IN",
+      "domains": [
+        "phonepe.com"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "+918068727374",
+          "label": "Customer care"
+        },
+        {
+          "number": "+912268727374",
+          "label": "Customer care"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {
+        "x": [
+          "@PhonePeSupport"
+        ],
+        "facebook": [
+          "OfficialPhonePe"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.phonepe.com/trust-and-safety/",
+          "note": "Official PhonePe Trust & Safety page listing customer care 080-68727374 / 022-68727374 and 1930 / cybercrime.gov.in fraud reporting"
+        },
+        {
+          "url": "https://www.phonepe.com/blog/trust-and-safety/make-safe-digital-payments-with-phonepe/",
+          "note": "Official PhonePe page listing official support channels and social handles; warns never to search for support numbers"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles and app package IDs omitted: not verified from an official source. PhonePe warns users not to search Google/social media for support numbers."
+    },
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India",
+      "aliases": [
+        "RBI"
+      ],
+      "category": "government",
+      "country": "IN",
+      "domains": [
+        "rbi.org.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26496",
+          "note": "Official RBI page stating the official website is https://www.rbi.org.in"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "Domain only. Phone numbers, SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source. RBI does not ask the public for OTP/PIN/CVV or KYC payment."
+    },
+    {
+      "id": "sanchar-saathi",
+      "name": "Sanchar Saathi (Department of Telecommunications)",
+      "aliases": [
+        "SancharSaathi",
+        "Chakshu",
+        "DoT"
+      ],
+      "category": "government",
+      "country": "IN",
+      "domains": [
+        "sancharsaathi.gov.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://sancharsaathi.gov.in/",
+          "note": "Official Sanchar Saathi portal (Department of Telecommunications): Chakshu reports suspected fraud communication; if money is lost, report at 1930 or cybercrime.gov.in"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "Domain only; no general helpline number verified on the official portal, so none is listed. Use Chakshu on the portal to report suspected fraud calls/SMS/WhatsApp. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "aliases": [
+        "SBI",
+        "State Bank"
+      ],
+      "category": "bank",
+      "country": "IN",
+      "domains": [
+        "sbi.bank.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "+9118001234",
+          "label": "Toll-free customer care"
+        },
+        {
+          "number": "+9118002100",
+          "label": "Toll-free customer care"
+        },
+        {
+          "number": "+911800112211",
+          "label": "Toll-free customer care"
+        },
+        {
+          "number": "+9118004253800",
+          "label": "Toll-free customer care"
+        },
+        {
+          "number": "+918026599990",
+          "label": "Customer care (toll number)"
+        },
+        {
+          "number": "+911800111109",
+          "label": "Report unauthorised transactions"
+        },
+        {
+          "number": "+919449112211",
+          "label": "Report unauthorised transactions"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://sbi.bank.in/web/customer-care/contact-centre",
+          "note": "Official SBI contact centre page listing toll-free and toll numbers"
+        },
+        {
+          "url": "https://home.sbi.bank.in/hi/web/yono/blog/digital-arrest-scams-protect-yourself-from-cybercriminals.html",
+          "note": "Official SBI page listing SBI customer care numbers and 1930 national cybercrime helpline"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source for this seed entry."
+    },
+    {
+      "id": "uidai",
+      "name": "Unique Identification Authority of India (UIDAI)",
+      "aliases": [
+        "UIDAI",
+        "Aadhaar"
+      ],
+      "category": "government",
+      "country": "IN",
+      "domains": [
+        "uidai.gov.in"
+      ],
+      "smsSenderIds": [],
+      "phoneNumbers": [
+        {
+          "number": "1947",
+          "label": "Aadhaar toll-free helpline (short code)"
+        }
+      ],
+      "upiHandles": [],
+      "appPackages": {
+        "android": [],
+        "ios": []
+      },
+      "socialHandles": {},
+      "sources": [
+        {
+          "url": "https://uidai.gov.in/images/CircularRegaringDosandDonts_21Sept2022.pdf",
+          "note": "Official UIDAI circular: contact UIDAI on toll-free helpline 1947"
+        },
+        {
+          "url": "https://uidai.gov.in/images/Press_Release_23_3_23.pdf",
+          "note": "Official UIDAI press release: toll free number 1947, email help@uidai.gov.in"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+    }
+  ]
+}
