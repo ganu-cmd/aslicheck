@@ -1,0 +1,30 @@
+{
+  "id": "sanchar-saathi",
+  "name": "Sanchar Saathi (Department of Telecommunications)",
+  "aliases": [
+    "SancharSaathi",
+    "Chakshu",
+    "DoT"
+  ],
+  "category": "government",
+  "country": "IN",
+  "domains": [
+    "sancharsaathi.gov.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://sancharsaathi.gov.in/",
+      "note": "Official Sanchar Saathi portal (Department of Telecommunications): Chakshu reports suspected fraud communication; if money is lost, report at 1930 or cybercrime.gov.in"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "Domain only; no general helpline number verified on the official portal, so none is listed. Use Chakshu on the portal to report suspected fraud calls/SMS/WhatsApp. SMS sender IDs, UPI handles, app package IDs and social handles omitted."
+}
