@@ -1,0 +1,48 @@
+{
+  "id": "phonepe",
+  "name": "PhonePe",
+  "aliases": [
+    "PhonePe"
+  ],
+  "category": "payments",
+  "country": "IN",
+  "domains": [
+    "phonepe.com"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "+918068727374",
+      "label": "Customer care"
+    },
+    {
+      "number": "+912268727374",
+      "label": "Customer care"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {
+    "x": [
+      "@PhonePeSupport"
+    ],
+    "facebook": [
+      "OfficialPhonePe"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.phonepe.com/trust-and-safety/",
+      "note": "Official PhonePe Trust & Safety page listing customer care 080-68727374 / 022-68727374 and 1930 / cybercrime.gov.in fraud reporting"
+    },
+    {
+      "url": "https://www.phonepe.com/blog/trust-and-safety/make-safe-digital-payments-with-phonepe/",
+      "note": "Official PhonePe page listing official support channels and social handles; warns never to search for support numbers"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles and app package IDs omitted: not verified from an official source. PhonePe warns users not to search Google/social media for support numbers."
+}
