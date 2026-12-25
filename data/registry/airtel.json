@@ -1,0 +1,49 @@
+{
+  "id": "airtel",
+  "name": "Bharti Airtel",
+  "aliases": [
+    "Airtel"
+  ],
+  "category": "telecom",
+  "country": "IN",
+  "domains": [
+    "airtel.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "121",
+      "label": "Enquiries/requests from an Airtel number (short code)"
+    },
+    {
+      "number": "198",
+      "label": "Complaints, toll-free (short code)"
+    },
+    {
+      "number": "+919810012345",
+      "label": "From a non-Airtel number"
+    },
+    {
+      "number": "400",
+      "label": "Airtel Payments Bank, from an Airtel number (short code)"
+    },
+    {
+      "number": "+918800688006",
+      "label": "Airtel Payments Bank, from other numbers"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://www.airtel.in/blog/airtel-app/ways-to-talk-with-airtel-customer-care-support/",
+      "note": "Official Airtel support page listing 121, 198, 9810012345, and Airtel Payments Bank 400 / 8800688006"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source."
+}
