@@ -1,0 +1,62 @@
+{
+  "id": "sbi",
+  "name": "State Bank of India",
+  "aliases": [
+    "SBI",
+    "State Bank"
+  ],
+  "category": "bank",
+  "country": "IN",
+  "domains": [
+    "sbi.bank.in"
+  ],
+  "smsSenderIds": [],
+  "phoneNumbers": [
+    {
+      "number": "+9118001234",
+      "label": "Toll-free customer care"
+    },
+    {
+      "number": "+9118002100",
+      "label": "Toll-free customer care"
+    },
+    {
+      "number": "+911800112211",
+      "label": "Toll-free customer care"
+    },
+    {
+      "number": "+9118004253800",
+      "label": "Toll-free customer care"
+    },
+    {
+      "number": "+918026599990",
+      "label": "Customer care (toll number)"
+    },
+    {
+      "number": "+911800111109",
+      "label": "Report unauthorised transactions"
+    },
+    {
+      "number": "+919449112211",
+      "label": "Report unauthorised transactions"
+    }
+  ],
+  "upiHandles": [],
+  "appPackages": {
+    "android": [],
+    "ios": []
+  },
+  "socialHandles": {},
+  "sources": [
+    {
+      "url": "https://sbi.bank.in/web/customer-care/contact-centre",
+      "note": "Official SBI contact centre page listing toll-free and toll numbers"
+    },
+    {
+      "url": "https://home.sbi.bank.in/hi/web/yono/blog/digital-arrest-scams-protect-yourself-from-cybercriminals.html",
+      "note": "Official SBI page listing SBI customer care numbers and 1930 national cybercrime helpline"
+    }
+  ],
+  "lastVerified": "2026-12-25",
+  "notes": "SMS sender IDs, UPI handles, app package IDs and social handles omitted: not verified from an official source for this seed entry."
+}
